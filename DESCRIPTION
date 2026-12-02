@@ -107,4 +107,5 @@ Collate:
     'pkg_ready4use.R'
     'ready4use-package.R'
 Remotes: 
+    ready4-dev/ready4
     ready4-dev/ready4show
