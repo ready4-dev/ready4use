@@ -25,7 +25,7 @@ URL: https://ready4-dev.github.io/ready4use/,
     https://github.com/ready4-dev/ready4use, https://www.ready4-dev.com/
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 Suggests: 
     knitr,
     pkgload,
@@ -54,7 +54,7 @@ Imports:
     piggyback,
     purrr,
     readxl,
-    ready4,
+    ready4 (>= 0.2.0),
     ready4show (>= 0.0.0.9115),
     rlang,
     scales,
